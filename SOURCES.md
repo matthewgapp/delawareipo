@@ -175,7 +175,7 @@ The featured tile is Jog, whose company is a Delaware C corporation by its own s
 
 ## 10c. Share card
 
-`og.jpg` (2400×1260) shows the "Known issue" line: $85,165 is the authorized-shares tax on 10,000,000 shares and $400 the assumed-par tax for the same company with 8,000,000 issued and $50,000 in assets (§4); "Issue #1899", "Open" and "wontfix" are costume; $2,108.6M is fiscal 2026 revenue (§1). The share description's figures are $2.1B (fiscal 2026 revenue, §1), 2.29 million entities and over two-thirds of the Fortune 500 (§3).
+`og.jpg` (2400×1260): "Incorporate once. Pay forever." and "$2,108,600,000 · Annual revenue · FY2026", which is fiscal 2026 revenue of $2,108.6M (§1) written out (the state reports it to $0.1M), over a faint revenue curve, fiscal 2007–2026 (§1).
 
 ## 10d. Launch-page tropes
 
