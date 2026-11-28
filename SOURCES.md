@@ -1,8 +1,8 @@
 # Sources
 
-Every number on the page, where it comes from, and how the derived ones are computed. Re-verified 27 Nov 2026 against the primary documents cited below: the Division of Corporations' annual reports, the state budget books, DEFAC's October 2026 estimates, the University of Delaware impact study and HB 400.
+Every number on the page, where it comes from, and how the derived ones are computed. Re-verified 27–28 Nov 2026 against the primary documents linked below.
 
-This file stays off the page. The page is a parody; it isn't affiliated with the State of Delaware or any company shown, and it isn't legal or tax advice.
+The page is a parody made by the team at [Jog](https://usejog.com). It isn't affiliated with or endorsed by the State of Delaware or any other company shown, and it isn't legal or tax advice.
 
 ## 1. Revenue
 
@@ -77,7 +77,7 @@ Governor's FY2027 recommended budget, [Department of State](https://budget.delaw
 | Shown | Value |
 |---|---|
 | 2,287,728 entities on file (2.29 million), end of 2025 | LLCs 1,653,329 + corporations 425,765 + LPs/LLPs 177,520 + statutory trusts 31,114 |
-| +2,287,679 more (logo wall) | 2,287,728 − 49 |
+| "2,287,728 on file in all" (logo wall) | the end-of-2025 total; no subtraction, since Jog’s formation year isn’t on record |
 | Corporations on file 395,759 → 401,760 → 425,765, +24,005 | 2023–2025 columns; bar widths 92.95% and 94.36% of 425,765 |
 | New entities 289,810 → 334,461 (+15.4%) | 2024 and 2025 |
 | New corporations 58,313 → 74,716 (+28.1%) | 74,716 / 58,313 − 1 = 28.13% |
@@ -149,7 +149,27 @@ State of incorporation from SEC EDGAR `data.sec.gov/submissions`, re-checked 27 
 
 ## 10. Logo wall
 
-49 companies, each `stateOfIncorporation: "DE"` in its EDGAR submissions record; re-checked 27 Nov 2026 by `research/recheck_wall.py` (0 mismatches; the original selection is `research/verify_brands.py`). Logos: [Simple Icons](https://simpleicons.org) 16.35.0, [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md). The no-endorsement statement is in the footer disclaimers.
+49 companies, each `stateOfIncorporation: "DE"` in its EDGAR submissions record; re-checked 27 Nov 2026 against `data.sec.gov` (0 mismatches). Logos: [Simple Icons](https://simpleicons.org) 16.35.0, [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md). The no-endorsement statement is in the footer disclaimers.
+
+## 10b. Jog
+
+The featured tile is Jog, made by Machine Intelligence Technologies, Inc., a Delaware C corporation (the company's own statement; as a private company with no SEC filing, it has no EDGAR record). Jog made this page. Logo: Jog's own wordmark. Tagline from usejog.com: "GitHub runners for agent-scale development." The wall shows 50 companies; its last cell gives the total on file (2,287,728) rather than a remainder.
+
+## 10c. Share card
+
+`og.jpg` (2400×1260) shows the page's headline, the fiscal 2007–2026 revenue series and $2,108.6M (§1), and "Series C · $2.11B" (§11). The share description's figures are $2.1B (fiscal 2026 revenue, §1), 2.29 million entities and over two-thirds of the Fortune 500 (§3).
+
+## 10d. Launch-page tropes
+
+- "Introducing DE C-Corp 2026, trained since 1899": the General Corporation Law dates from 1899 (§5). "Backed by the Court of Chancery, est. 1792": courts.delaware.gov.
+- "ARR, if you squint": the stat is fiscal 2026 revenue ($2,108.6M); 89% of it is the recurring annual taxes ($1,886.6M).
+- "Known issue … $85,165. Workaround: $400" and "won't fix": the two legal methods (§4).
+- "Enterprise support includes a court": the Court of Chancery (§5).
+- Pricing plans: LLC $300 → $400 from tax year 2026 (HB 400), 1,653,329 LLCs on file vs 634,399 of every other kind (2025 report), "Most popular". C-Corp $175–$200,000 (§4); 9 in 10 C-corp startups on Carta (§3). Enterprise $250,000 for Large Corporate Filers; over two-thirds of the Fortune 500 (§3).
+- SDK block: illustrative; "filing online is required": [paytaxes](https://corp.delaware.gov/paytaxes/) ("required to be filed online"). Its outputs are §4's worked figures.
+- "Careers · hiring 0": Corporations unit positions 119 (FY2025 actual), 119 (FY2026 budget), 119 (FY2027 request and recommendation), FY2027 budget book.
+- "Filed with ♥ in Dover": the Division of Corporations is at 401 Federal Street, Dover ([contact](https://corp.delaware.gov/contact/)).
+- "Next scheduled event: March 1, 2027": the 2026 annual report and tax due date. Badges ("DGCL native", "Chancery-backed", "Title 8 compliant", "In production since 1899") are winks, not certifications.
 
 ## 11. Fictional
 
