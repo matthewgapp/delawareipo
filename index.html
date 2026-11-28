@@ -9,17 +9,17 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://delawareipo.com/">
 <meta property="og:site_name" content="delawareipo.com">
-<meta property="og:title" content="Delaware — Series C">
+<meta property="og:title" content="Delaware: incorporate once, pay forever">
 <meta property="og:description" content="Delaware crossed $2.1B in annual revenue. 2.29 million entities, over two-thirds of the Fortune 500, one invoice a year.">
 <meta property="og:image" content="https://delawareipo.com/og.jpg">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
-<meta property="og:image:alt" content="Delaware: Incorporate once. Pay forever. A revenue chart rising from fiscal 2007 to $2,108.6M in fiscal 2026.">
+<meta property="og:image:alt" content="Delaware, issue #1899, open, wontfix: Known issue: the invoice says $85,165. Workaround: $400. A startup with 10M authorized shares, priced by the share, then by its assets. FY2026 revenue $2,108.6M.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Delaware — Series C">
+<meta name="twitter:title" content="Delaware: incorporate once, pay forever">
 <meta name="twitter:description" content="Delaware crossed $2.1B in annual revenue. 2.29 million entities, over two-thirds of the Fortune 500, one invoice a year.">
 <meta name="twitter:image" content="https://delawareipo.com/og.jpg">
-<meta name="twitter:image:alt" content="Delaware: Incorporate once. Pay forever. A revenue chart rising from fiscal 2007 to $2,108.6M in fiscal 2026.">
+<meta name="twitter:image:alt" content="Delaware, issue #1899, open, wontfix: Known issue: the invoice says $85,165. Workaround: $400. A startup with 10M authorized shares, priced by the share, then by its assets. FY2026 revenue $2,108.6M.">
 <link rel="canonical" href="https://delawareipo.com/">
 <meta name="theme-color" content="#F4F3EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A0A09" media="(prefers-color-scheme: dark)">
@@ -181,6 +181,18 @@ h2 .m{color:var(--soft)}
 .backed{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:26px;font-size:13px;color:var(--muted)}
 .backed b{color:var(--ink);font-weight:500}
 .backed span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--line-2);margin-right:8px;vertical-align:2px}
+.issue .chat-head{align-items:flex-start}
+.issue .chat-head b{font-size:15px;line-height:1.35}
+.iss-st{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;border-radius:999px;background:var(--gain-soft);color:var(--gain);font:500 12px var(--sans);flex:none;margin-top:1px}
+.iss-st i{width:7px;height:7px;border-radius:50%;border:1.5px solid currentColor}
+.issue .msgs{justify-content:flex-start;gap:0}
+.labels{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.lb{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;border:1px solid var(--line-2);font:500 11.5px var(--mono);color:var(--ink-2)}
+.lb.wf{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cm{padding:12px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.5;color:var(--ink-2)}
+.cm>b:first-child{display:block;font-size:12px;font-weight:600;letter-spacing:.02em;color:var(--ink);margin-bottom:2px}
+.cm b{color:var(--ink);font-weight:600}
+.cm.hide{display:none}.cm.pop{animation:pop .45s var(--ease)}
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px}
 .plan{padding:26px;display:flex;flex-direction:column;gap:14px;position:relative}
 .plan.pop{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
@@ -664,7 +676,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;background:var(--bg-
   .inv:nth-last-child(2){border-bottom:1px solid var(--line)}
   .faq summary{font-size:16px}
   .cta-row .btn{flex:1 1 100%}
-  .tbl.full,.full-k{display:none}
+  .tbl.full,.full-k,.shot-under{display:none}
   .plans{grid-template-columns:minmax(0,1fr);gap:22px}
   .plan .pp{font-size:38px}
   .code pre{font-size:12px;padding:16px;white-space:pre-wrap;word-break:break-word}
@@ -817,7 +829,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;background:var(--bg-
 
 <section class="stats" aria-label="Company metrics">
   <div class="wrap stats-grid">
-    <div class="stat"><div class="stat-v">$2.11B</div><div class="stat-l">ARR, if you squint. Fiscal 2026 revenue</div></div>
+    <div class="stat"><div class="stat-v">$2.11B</div><div class="stat-l">Revenue, fiscal 2026. Call it ARR</div></div>
     <div class="stat"><div class="stat-v">~97%</div><div class="stat-l">Margin, fiscal 2025</div></div>
     <div class="stat"><div class="stat-v">29.7%</div><div class="stat-l">Of the state’s General Fund, fiscal&nbsp;2026</div></div>
     <div class="stat"><div class="stat-v">74,716</div><div class="stat-l">New corporations in 2025, up 28%</div></div>
@@ -831,7 +843,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;background:var(--bg-
         <div class="eyebrow"><b>01</b><i></i>Product</div>
         <h2>Known issue: the invoice says $85,165. <span class="m">Workaround: $400.</span></h2>
       </div>
-      <p class="sub">A startup with 10,000,000 authorized shares gets a notice priced by the share: $85,165. Priced on assets instead (8,000,000 issued, $50,000 in total assets), it owes $400. Both methods are legal. You pay the lower one, if you ask. Status: won’t fix.</p>
+      <p class="sub">Priced by the share, a startup with 10,000,000 authorized shares owes $85,165. Priced on its assets, it owes $400. Both are legal. The notice uses the first one.</p>
     </div>
 
     <div class="shot rv" aria-label="Product illustration: a chat with a franchise tax agent beside an estimate">
@@ -840,21 +852,20 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;background:var(--bg-
         <span class="badge">Demo</span>
       </div>
       <div class="shot-body">
-        <div class="chat">
+        <div class="chat issue">
           <div class="chat-head">
-            <span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 22.5 12 12 22.5 1.5 12Z" fill="currentColor"/></svg></span>
-            <div><b>Delaware Agent</b><small>Franchise tax, explained</small></div>
-            <span class="model">dgcl-2026</span>
+            <span class="iss-st"><i></i>Open</span>
+            <div><b>Notice prices a pre-revenue startup at $85,165</b><small>Issue #1899 · opened by every founder, every winter</small></div>
           </div>
-          <div class="msgs" id="msgs">
-            <div class="msg u">What will Acme AI owe Delaware for 2026?</div>
-            <div class="msg a"><span class="tool"><i></i>read_stock_ledger</span><br>The state’s notice will use the authorized shares method: <b>$85,165.00</b> on your 10,000,000 shares, plus the $50 annual report fee.</div>
-            <div class="msg u">We have $50k in the bank and no revenue.</div>
-            <div class="msg a hide" id="msgFix"><span class="tool"><i></i>assumed_par_value_capital</span><br>Then file with the other method. $50,000 in total gross assets over 8,000,000 issued shares is an assumed par of $0.00625, so your capital is $62,500. That’s under $1M, so you owe the <b>$400.00</b> minimum.</div>
+          <div class="msgs">
+            <div class="labels"><span class="lb wf">wontfix</span><span class="lb">pricing</span><span class="lb">workaround available</span></div>
+            <div class="cm"><b>Steps to reproduce</b>Authorize 10,000,000 shares. Issue 8,000,000. Keep $50,000 in total assets. Wait for the annual notice.</div>
+            <div class="cm"><b>Expected</b>A tax that reflects a company with $50,000 in assets.</div>
+            <div class="cm"><b>Actual</b>$85,165.00, plus the $50 annual report fee. The notice prices by authorized shares.</div>
+            <div class="cm hide" id="msgFix"><b>Workaround</b>File with the assumed par value capital method: $50,000 ÷ 8,000,000 issued = $0.00625 assumed par, so capital is $62,500. Under $1M, so you owe the <b>$400.00</b> minimum. Both methods are legal; you pay the lower one.</div>
           </div>
           <div class="compose">
-            <div class="chips"><button class="chip hi" id="recalcBtn">Recalculate with assumed par value</button><button class="chip" data-toast="The human tier is your lawyer. Pricing on request.">Talk to a human</button></div>
-            <div class="fakeinput" aria-hidden="true"><span>Ask Delaware anything…</span><span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></span></div>
+            <div class="chips"><button class="chip hi" id="recalcBtn">Apply workaround</button><button class="chip" data-toast="Escalation path: your lawyer, then the Court of Chancery.">Escalate</button></div>
           </div>
         </div>
         <div class="est">
@@ -920,8 +931,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;background:var(--bg-
       <div class="limits">
         <h3>Known limitations</h3>
         <ul>
-          <li>Notices price by authorized shares, so a pre-revenue startup can see a five-figure number.</li>
-          <li>Five-figure outputs are usually fixed by switching to the assumed par value capital method.</li>
+          <li>Known pricing issue: see issue #1899, status won’t fix.</li>
           <li>Leaving takes a board vote, a stockholder vote and, usually, lawyers. Some customers did it anyway.</li>
         </ul>
       </div>
@@ -936,7 +946,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;background:var(--bg-
         <div class="eyebrow"><b>03</b><i></i>Evals</div>
         <h2>State of the art on every benchmark. <span class="m">Except one.</span></h2>
       </div>
-      <p class="sub">Delaware against last year’s Delaware, on the numbers founders and general counsels choose by. We publish the regression too.</p>
+      <p class="sub">One regression: share of U.S.-based IPOs, 81.4% → nearly 70%. We publish it anyway.</p>
     </div>
     <div class="card tbl rv">
       <table>
@@ -947,7 +957,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;background:var(--bg-
           <tr><td><b>Entities on file</b><small>At year-end<span class="hide-sm">, 2024 → 2025</span></small></td><td class="prev hide-sm">2,157,482</td><td class="now">2,287,728<small class="u-sm dsm up">+6.0%</small></td><td class="r hide-sm"><span class="d up">+6.0%</span></td></tr>
           <tr><td><b>Revenue</b><small>$M, FY2025 → FY2026</small></td><td class="prev hide-sm">2,050.4</td><td class="now">2,108.6<small class="u-sm dsm up">+2.8%</small></td><td class="r hide-sm"><span class="d up">+2.8%</span></td></tr>
           <tr><td><b>Fortune 500</b><small>Share incorporated here<span class="hide-sm">, 2024 → 2025</span></small></td><td class="prev hide-sm">66.7%</td><td class="now">over 2/3<small class="u-sm dsm eq">≈</small></td><td class="r hide-sm"><span class="d eq">≈</span></td></tr>
-          <tr><td><b>IPO-Bench</b><small>Share of U.S.-based IPOs<span class="hide-sm">, 2024 → 2025</span></small></td><td class="prev hide-sm">81.4%</td><td class="now">nearly 70%<small class="u-sm dsm dn">regressed</small></td><td class="r hide-sm"><span class="d dn">regressed</span></td></tr>
+          <tr><td><b>IPO-Bench</b><small>Share of U.S.-based IPOs<span class="hide-sm">, 2024 → 2025</span></small></td><td class="prev hide-sm">81.4%</td><td class="now">nearly 70%<small class="u-sm dsm dn">from 81.4% · regressed</small></td><td class="r hide-sm"><span class="d dn">regressed</span></td></tr>
           <tr><td><b>Carta C&#8209;corps</b><small>C-corp startups on Carta<span class="hide-sm"> incorporated here</span>, Feb 2025</small></td><td class="prev hide-sm">—</td><td class="now">~90%<small class="u-sm dsm eq">steady</small></td><td class="r hide-sm"><span class="d eq">steady</span></td></tr>
         </tbody>
       </table>
@@ -1104,9 +1114,9 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;background:var(--bg-
     <div class="head wide">
       <div>
         <div class="eyebrow"><b>07</b><i></i>Growth</div>
-        <h2>The AI boom runs on C&#8209;corps. <span class="m">Business is good.</span></h2>
+        <h2>205 new corporations a day. <span class="m">Weekends included.</span></h2>
       </div>
-      <p class="sub">New corporations jumped 28% in 2025, to 205 a day, weekends included. Each one arrives with a pitch deck, a registered agent and a March 1.</p>
+      <p class="sub">New corporations jumped 28% in 2025, to 74,716. Each one arrives with a registered agent and, for the domestic ones, a March 1.</p>
     </div>
     <div class="card bars-card rv">
       <div class="k">New Delaware corporations, by calendar year</div>
@@ -1116,13 +1126,13 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;background:var(--bg-
       <div class="chart-cap"><span>Corporations only. LLCs, partnerships and trusts are another 259,745.</span><span>2017–2025</span></div>
     </div>
     <div class="pain" style="margin-top:40px">
-      <div><b>205</b><span>New corporations a day in 2025</span></div>
+      <div><b>+28%</b><span>New corporations, 2025 over 2024</span></div>
       <div><b>+80%</b><span>New corporations in 2025 against 2017: 41,553 then, 74,716 now</span></div>
       <div><b>334,461</b><span>New entities of every kind in 2025</span></div>
       <div><b>2.2</b><span>Entities on file per Delaware resident</span></div>
     </div>
     <figure class="card story rv">
-      <blockquote>“Our agents ship code all day. Our C&#8209;corp ships one report a year, by March 1.”</blockquote>
+      <blockquote>“Our agents ship all day. Delaware’s fastest lane is 30 minutes, for up to $10,000.”</blockquote>
       <figcaption><a href="https://usejog.com/?utm_source=delaware&amp;utm_medium=parody&amp;utm_campaign=series-c" target="_blank" rel="noopener" aria-label="Jog, GitHub runners for agent-scale development. Opens usejog.com in a new tab."><svg viewBox="-81 -710 1363 959" aria-hidden="true" class="jog-wm sm">
       <g transform="scale(1 -1)" fill="currentColor"><path transform="translate(0 0)" d="M12.1 -248.6Q-16.4 -248.6 -36.1 -240.6Q-55.8 -232.5 -66.6 -219.1Q-77.5 -205.7 -80.7 -190.2Q-74.9 -166.9 -58.8 -155.3Q-42.8 -143.7 -19.3 -143.7Q1.6 -143.7 18.9 -152.4Q36.1 -161.1 53.1 -179.9L91.3 -218.2V-223.6H59.7V-212.1Q68.9 -206.3 75.1 -198Q81.4 -189.8 86.9 -174.3Q94.7 -151.1 97.9 -115.1Q101.2 -79.2 101.8 -28.9Q102.4 21.4 102.4 88.2V256.3Q102.4 298.1 101.9 326Q101.4 354 99.4 384.4L26.4 395.4V426.3L189.8 484.8L203.9 475L200.7 339.1V71.8Q200.7 -0.4 196.1 -50.1Q191.6 -99.8 178.4 -133.6Q165.2 -167.4 140.2 -192.8Q111.9 -221.1 81.7 -234.9Q51.4 -248.6 12.1 -248.6Z"/><path transform="translate(245 0)" d="M271 -13.4Q208.3 -13.4 155.9 15.2Q103.5 43.7 72.1 99.3Q40.6 154.9 40.6 234.3Q40.6 314.5 72.8 370.5Q105 426.5 157.5 455.7Q210 484.8 271 484.8Q332.3 484.8 384.8 456Q437.3 427.1 469.6 371.4Q501.9 315.7 501.9 235.1Q501.9 155.6 469.9 99.8Q437.9 44 385.5 15.3Q333.2 -13.4 271 -13.4ZM271 27.4Q309.4 27.4 336.3 50.4Q363.2 73.4 377.4 119.3Q391.7 165.2 391.7 234.7Q391.7 304.9 377.4 351Q363.2 397.1 336.3 420.3Q309.4 443.4 271 443.4Q232.5 443.4 205.5 420.1Q178.6 396.9 164.6 350.4Q150.6 304 150.6 233.9Q150.6 164.6 164.6 118.8Q178.6 73.1 205.5 50.3Q232.5 27.4 271 27.4Z"/><path transform="translate(787 0)" d="M221.5 -241.1Q153 -241.1 110.4 -225.6Q67.8 -210.1 48.1 -183Q28.5 -155.9 28.5 -122.5Q28.5 -96.3 42.2 -74.5Q55.9 -52.8 85.3 -33.7Q114.7 -14.5 161 2L168 -4.5Q150.4 -19.7 137.8 -34.7Q125.3 -49.7 118.9 -66.2Q112.6 -82.7 112.6 -104.8Q112.6 -135.8 127.6 -156.8Q142.7 -177.9 171 -187.9Q199.4 -197.9 239.3 -197.9Q293.8 -197.9 330.4 -184.2Q366.9 -170.5 385.1 -147.5Q403.3 -124.4 403.3 -95.9Q403.3 -62 380.9 -41.3Q358.5 -20.5 307.2 -20.5H197Q181.2 -20.5 165.6 -19.4Q150.1 -18.3 136.8 -15.6L136.5 -12.7Q98.6 -4.9 77.6 16.4Q56.6 37.6 56.6 71.7Q56.6 101.4 76.4 130.3Q96.2 159.3 139.2 194.1V204.1L169 187.4Q149 168 140.3 151.5Q131.6 135 131.6 118.1Q131.6 92 148.2 79.7Q164.9 67.3 200.3 67.3H319.5Q378 67.3 415.3 52Q452.6 36.6 470.5 7.7Q488.5 -21.1 488.5 -62Q488.5 -96.2 471.4 -128.2Q454.3 -160.2 420.9 -185.9Q387.4 -211.5 337.5 -226.3Q287.5 -241.1 221.5 -241.1ZM236.2 159.8Q181.6 159.8 140 178.7Q98.4 197.7 75.4 233.9Q52.5 270.1 52.5 321.9Q52.5 373.2 75.9 409.6Q99.3 446 140.9 465.4Q182.5 484.8 236.8 484.8Q268.9 484.8 295.8 478.5Q322.7 472.2 344.7 460.1Q366.7 447.9 382.5 430.1L385.4 427.2Q402.5 407.5 411.5 381.2Q420.6 354.9 420.6 322.2Q420.6 271.9 397.3 235.2Q374 198.5 332.4 179.1Q290.7 159.8 236.2 159.8ZM235.2 195.9Q264 195.9 284.6 211.8Q305.1 227.6 315.9 256.4Q326.6 285.2 326.6 324.5Q326.6 363.4 316.1 391.1Q305.6 418.7 285.6 433.4Q265.7 448 237.6 448Q209.7 448 189.1 432.6Q168.6 417.1 157.8 389Q146.9 360.8 146.9 321.5Q146.9 282.8 157.4 254.4Q167.8 226 187.4 211Q207 195.9 235.2 195.9ZM352.4 408.8 351.8 434.8H357.6L481.5 485.3L495.1 475.8V408.8Z"/></g><circle cx="148.6" cy="-644" r="66" fill="var(--jog-dot, #5f7f3a)"/>
     </svg><span>The team at Jog · GitHub runners for agent-scale development <span aria-hidden="true">↗</span></span></a></figcaption>
@@ -1163,7 +1173,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;background:var(--bg-
     <div class="plans">
       <div class="card plan pop"><span class="tag2">Most popular</span><h3>LLC</h3><div class="pp"><span class="was">$300</span>$400<small>/ year</small></div><ul><li>1,653,329 on file, more than every other kind combined</li><li>No annual report. Due June 1</li><li>New price from tax year 2026</li></ul></div>
       <div class="card plan"><h3>C&#8209;Corp</h3><div class="pp">$175<small>to $200,000 / year</small></div><ul><li>Founders’ choice: 9 in 10 C&#8209;corp startups on Carta</li><li>Two pricing methods. You pay the lower one</li><li>Annual report $50, due March 1</li></ul></div>
-      <div class="card plan"><h3>Enterprise</h3><div class="pp">$250,000<small>/ year</small></div><ul><li>Large Corporate Filers: listed, $750M+ revenue or assets</li><li>Flat price. No method to pick</li><li>Over two-thirds of the Fortune 500 are customers</li></ul><button class="btn btn-secondary btn-sm" data-toast="Our enterprise sales team is a statute: 8 Del. C. § 503.">Contact sales</button></div>
+      <div class="card plan"><h3>Enterprise</h3><div class="pp">$250,000<small>/ year</small></div><ul><li>Large Corporate Filers: listed, $750M+ revenue or assets</li><li>Flat price. No method to pick</li><li>Over two-thirds of the Fortune 500 are customers</li></ul><button class="btn btn-secondary btn-sm" data-toast="Price is set by 8 Del. C. § 503. Nobody negotiates.">Contact sales (it’s a statute)</button></div>
     </div>
     <div class="k full-k" style="margin:0 0 12px">Full price list</div>
     <div class="card tbl full rv">
@@ -1442,7 +1452,7 @@ acme.franchise_tax(method=<span class="s">"assumed_par"</span>,
     $('#lnTax').textContent = usd(recalced ? hB : hA, 2); $('#lnTot').textContent = usd(to, 2);
     $('#methodBadge').textContent = recalced ? 'Assumed par value capital' : 'Authorized shares method';
     $('#dueWhy').textContent = recalced ? '$400 minimum: assumed par value capital is under $1,000,000' : '$250 for the first 10,000 shares, then $85 for each 10,000 more';
-    $('#recalcBtn').textContent = recalced ? 'Undo (feel the fear again)' : 'Recalculate with assumed par value';
+    $('#recalcBtn').textContent = recalced ? 'Undo (feel the fear again)' : 'Apply workaround';
     const fix = $('#msgFix'); fix.classList.toggle('hide', !recalced); fix.classList.toggle('pop', recalced);
     $('#savedChip').classList.toggle('on', recalced);
   });

@@ -157,13 +157,14 @@ The featured tile is Jog, made by Machine Intelligence Technologies, Inc., a Del
 
 ## 10c. Share card
 
-`og.jpg` (2400×1260) shows the page's headline, the fiscal 2007–2026 revenue series and $2,108.6M (§1), and "Series C · $2.11B" (§11). The share description's figures are $2.1B (fiscal 2026 revenue, §1), 2.29 million entities and over two-thirds of the Fortune 500 (§3).
+`og.jpg` (2400×1260) shows the "Known issue" line: $85,165 is the authorized-shares tax on 10,000,000 shares and $400 the assumed-par tax for the same company with 8,000,000 issued and $50,000 in assets (§4); "Issue #1899", "Open" and "wontfix" are costume; $2,108.6M is fiscal 2026 revenue (§1). The share description's figures are $2.1B (fiscal 2026 revenue, §1), 2.29 million entities and over two-thirds of the Fortune 500 (§3).
 
 ## 10d. Launch-page tropes
 
 - "Introducing DE C-Corp 2026, trained since 1899": the General Corporation Law dates from 1899 (§5). "Backed by the Court of Chancery, est. 1792": courts.delaware.gov.
-- "ARR, if you squint": the stat is fiscal 2026 revenue ($2,108.6M); 89% of it is the recurring annual taxes ($1,886.6M).
-- "Known issue … $85,165. Workaround: $400" and "won't fix": the two legal methods (§4).
+- "Revenue, fiscal 2026. Call it ARR": $2,108.6M; 89% of it is the recurring annual taxes ($1,886.6M).
+- "Known issue … $85,165. Workaround: $400", the issue card and "wontfix": the two legal methods (§4) on the sample company.
+- "205 new corporations a day. Weekends included.": 74,716 / 365 (§3). Jog quote "Delaware's fastest lane is 30 minutes, for up to $10,000": HB 400 § 391(h) cap (§4).
 - "Enterprise support includes a court": the Court of Chancery (§5).
 - Pricing plans: LLC $300 → $400 from tax year 2026 (HB 400), 1,653,329 LLCs on file vs 634,399 of every other kind (2025 report), "Most popular". C-Corp $175–$200,000 (§4); 9 in 10 C-corp startups on Carta (§3). Enterprise $250,000 for Large Corporate Filers; over two-thirds of the Fortune 500 (§3).
 - SDK block: illustrative; "filing online is required": [paytaxes](https://corp.delaware.gov/paytaxes/) ("required to be filed online"). Its outputs are §4's worked figures.
