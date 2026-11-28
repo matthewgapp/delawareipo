@@ -2,7 +2,7 @@
 
 Every number on the page, where it comes from, and how the derived ones are computed. Re-verified 27–28 Nov 2026 against the primary documents linked below.
 
-The page is a parody made by the team at [Jog](https://usejog.com). It isn't affiliated with or endorsed by the State of Delaware or any other company shown, and it isn't legal or tax advice.
+The page is a parody. It isn't affiliated with or endorsed by the State of Delaware, and it isn't legal or tax advice. Companies shown on the logo wall don't endorse it.
 
 ## 1. Revenue
 
@@ -171,7 +171,7 @@ Text wordmarks are the company's name set in the page's typeface, not a copy of 
 
 ## 10b. Jog
 
-The featured tile is Jog, made by Machine Intelligence Technologies, Inc., a Delaware C corporation (the company's own statement; as a private company with no SEC filing, it has no EDGAR record). Jog made this page. Logo: Jog's own wordmark. Tagline from usejog.com: "GitHub runners for agent-scale development." The wall shows Jog plus 56 companies; its last cell gives the total on file (2,287,728) rather than a remainder.
+The featured tile is Jog, whose company is a Delaware C corporation by its own statement (a private company with no SEC filing, so no EDGAR record). Logo: Jog's own wordmark. Tagline from usejog.com: "GitHub runners for agent-scale development." The wall shows Jog plus 56 companies; its last cell gives the total on file (2,287,728) rather than a remainder.
 
 ## 10c. Share card
 
