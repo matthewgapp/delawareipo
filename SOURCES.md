@@ -149,11 +149,29 @@ State of incorporation from SEC EDGAR `data.sec.gov/submissions`, re-checked 27 
 
 ## 10. Logo wall
 
-49 companies, each `stateOfIncorporation: "DE"` in its EDGAR submissions record; re-checked 27 Nov 2026 against `data.sec.gov` (0 mismatches). Logos: [Simple Icons](https://simpleicons.org) 16.35.0, [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md). The no-endorsement statement is in the footer disclaimers.
+The original 49 companies (Boeing since removed), each `stateOfIncorporation: "DE"` in its EDGAR submissions record; re-checked 27 Nov 2026 against `data.sec.gov` (0 mismatches). Logos: [Simple Icons](https://simpleicons.org) 16.35.0, [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md). The no-endorsement statement is in the footer disclaimers.
+
+### 10a. AI names added 28 Nov 2026 (wall ordered AI first: frontier labs and AI infrastructure, AI-native companies, then the rest)
+
+| Company | Delaware source |
+|---|---|
+| Anthropic | Anthropic, PBC: EDGAR stateOfIncorporation DE (CIK 2130357); [GLEIF LEI 984500B6DEB8CEBC4Z70](https://search.gleif.org/#/record/984500B6DEB8CEBC4Z70), US-DE. Its [terms](https://www.anthropic.com/legal/consumer-terms): "Anthropic is a Public Benefit Corporation." |
+| OpenAI | Its [terms of use](https://openai.com/policies/row-terms-of-use/) (effective 1 Jan 2026): "These Terms form an agreement between you and OpenAI OpCo, LLC, a Delaware company". Also [GLEIF LEI 984500C7AD3A48B9FP18](https://search.gleif.org/#/record/984500C7AD3A48B9FP18), OPENAI OPCO, LLC, jurisdiction US-DE, registration authority Delaware Division of Corporations; also OPENAI GLOBAL, LLC ([2549007Z729LE3G6JG37](https://search.gleif.org/#/record/2549007Z729LE3G6JG37)), US-DE. OpenAI's [structure page](https://openai.com/our-structure): "The for-profit is now a public benefit corporation, called OpenAI Group PBC" (it names no state). Shown as a text wordmark: Simple Icons carries no OpenAI mark. |
+| Scale AI | [GLEIF LEI 2549009WDXIYQKT0WP71](https://search.gleif.org/#/record/2549009WDXIYQKT0WP71), SCALE AI, INC., US-DE, Delaware Division of Corporations. Text wordmark. |
+| Palantir | Form 10-Q filed 3 Nov 2026, cover: "Delaware (State or other jurisdiction of incorporation or organization)"; [GLEIF LEI 549300UVN46B3BBDHO85](https://search.gleif.org/#/record/549300UVN46B3BBDHO85), US-DE. EDGAR's field is blank. |
+| Perplexity | Perplexity AI, Inc., EDGAR DE (CIK 1972171) |
+| Hugging Face | Hugging Face Inc, EDGAR DE (CIK 1739138) |
+| Replit | REPLIT, INC., EDGAR DE (CIK 1920974) |
+| Modal | Modal Labs, Inc., EDGAR DE (CIK 2088132) |
+| LangChain | its [terms of service](https://www.langchain.com/terms-of-service): "LangChain Inc., a Delaware corporation"; [GLEIF LEI 254900W76Q0KHSVUUA73](https://search.gleif.org/#/record/254900W76Q0KHSVUUA73), US-DE |
+
+Left off: Cursor (Anysphere's May 2026 contract says "a Delaware corporation", but its LEI record, updated 9 Nov 2026, lists a Texas entity created 28 Aug 2026, so it isn't shown); Glean (the only Delaware statement found is in an opposing party's complaint); Cohere, Character.ai (no source found); Mistral (French); Datadog (EDGAR: Nevada); Microsoft (Washington), Apple (California), xAI; Broadcom (icon has its own license terms); Boeing (removed to keep the grid's rows whole).
+
+Text wordmarks are the company's name set in the page's typeface, not a copy of any logo.
 
 ## 10b. Jog
 
-The featured tile is Jog, made by Machine Intelligence Technologies, Inc., a Delaware C corporation (the company's own statement; as a private company with no SEC filing, it has no EDGAR record). Jog made this page. Logo: Jog's own wordmark. Tagline from usejog.com: "GitHub runners for agent-scale development." The wall shows 50 companies; its last cell gives the total on file (2,287,728) rather than a remainder.
+The featured tile is Jog, made by Machine Intelligence Technologies, Inc., a Delaware C corporation (the company's own statement; as a private company with no SEC filing, it has no EDGAR record). Jog made this page. Logo: Jog's own wordmark. Tagline from usejog.com: "GitHub runners for agent-scale development." The wall shows Jog plus 56 companies; its last cell gives the total on file (2,287,728) rather than a remainder.
 
 ## 10c. Share card
 
